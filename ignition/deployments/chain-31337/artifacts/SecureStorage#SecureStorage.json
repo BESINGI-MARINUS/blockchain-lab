@@ -1,0 +1,201 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "SecureStorage",
+  "sourceName": "contracts/SecureStorage.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [],
+      "name": "EnforcedPause",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ExpectedPause",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "owner",
+          "type": "address"
+        }
+      ],
+      "name": "OwnableInvalidOwner",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "account",
+          "type": "address"
+        }
+      ],
+      "name": "OwnableUnauthorizedAccount",
+      "type": "error"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "previousOwner",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "newOwner",
+          "type": "address"
+        }
+      ],
+      "name": "OwnershipTransferred",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "address",
+          "name": "account",
+          "type": "address"
+        }
+      ],
+      "name": "Paused",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "address",
+          "name": "account",
+          "type": "address"
+        }
+      ],
+      "name": "Unpaused",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "updater",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "newValue",
+          "type": "uint256"
+        }
+      ],
+      "name": "ValueUpdated",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "getValue",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "pause",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "paused",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "renounceOwnership",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_val",
+          "type": "uint256"
+        }
+      ],
+      "name": "setValue",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "newOwner",
+          "type": "address"
+        }
+      ],
+      "name": "transferOwnership",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "unpause",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080604052348015600e575f5ffd5b503380603357604051631e4fbdf760e01b81525f600482015260240160405180910390fd5b603a81603f565b50608e565b5f80546001600160a01b038381166001600160a01b0319831681178455604051919092169283917f8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e09190a35050565b6103b58061009b5f395ff3fe608060405234801561000f575f5ffd5b5060043610610085575f3560e01c8063715018a611610058578063715018a6146100d85780638456cb59146100e05780638da5cb5b146100e8578063f2fde38b14610102575f5ffd5b806320965255146100895780633f4ba83a1461009f57806355241077146100a95780635c975abb146100bc575b5f5ffd5b6001546040519081526020015b60405180910390f35b6100a7610115565b005b6100a76100b736600461033b565b610127565b5f54600160a01b900460ff166040519015158152602001610096565b6100a7610174565b6100a7610185565b5f546040516001600160a01b039091168152602001610096565b6100a7610110366004610352565b610195565b61011d6101d7565b610125610203565b565b61012f6101d7565b610137610257565b600181905560405181815233907f0451f3221a374dd8957a588aa8cbc13847d22a09911e57dbf3a75ea71b0669c19060200160405180910390a250565b61017c6101d7565b6101255f610281565b61018d6101d7565b6101256102d0565b61019d6101d7565b6001600160a01b0381166101cb57604051631e4fbdf760e01b81525f60048201526024015b60405180910390fd5b6101d481610281565b50565b5f546001600160a01b031633146101255760405163118cdaa760e01b81523360048201526024016101c2565b61020b610312565b5f805460ff60a01b191690557f5db9ee0a495bf2e6ff9c91a7834c1ba4fdd244a5e8aa4e537bd38aeae4b073aa335b6040516001600160a01b03909116815260200160405180910390a1565b5f54600160a01b900460ff16156101255760405163d93c066560e01b815260040160405180910390fd5b5f80546001600160a01b038381166001600160a01b0319831681178455604051919092169283917f8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e09190a35050565b6102d8610257565b5f805460ff60a01b1916600160a01b1790557f62e78cea01bee320cd4e420270b5ea74000d11b0c9f74754ebdbfc544b05a25861023a3390565b5f54600160a01b900460ff1661012557604051638dfc202b60e01b815260040160405180910390fd5b5f6020828403121561034b575f5ffd5b5035919050565b5f60208284031215610362575f5ffd5b81356001600160a01b0381168114610378575f5ffd5b939250505056fea264697066735822122047f4b2b1a3d956220fab3a3465e9e2361e3004ca933ea551c638087e469d7b4364736f6c634300081c0033",
+  "deployedBytecode": "0x608060405234801561000f575f5ffd5b5060043610610085575f3560e01c8063715018a611610058578063715018a6146100d85780638456cb59146100e05780638da5cb5b146100e8578063f2fde38b14610102575f5ffd5b806320965255146100895780633f4ba83a1461009f57806355241077146100a95780635c975abb146100bc575b5f5ffd5b6001546040519081526020015b60405180910390f35b6100a7610115565b005b6100a76100b736600461033b565b610127565b5f54600160a01b900460ff166040519015158152602001610096565b6100a7610174565b6100a7610185565b5f546040516001600160a01b039091168152602001610096565b6100a7610110366004610352565b610195565b61011d6101d7565b610125610203565b565b61012f6101d7565b610137610257565b600181905560405181815233907f0451f3221a374dd8957a588aa8cbc13847d22a09911e57dbf3a75ea71b0669c19060200160405180910390a250565b61017c6101d7565b6101255f610281565b61018d6101d7565b6101256102d0565b61019d6101d7565b6001600160a01b0381166101cb57604051631e4fbdf760e01b81525f60048201526024015b60405180910390fd5b6101d481610281565b50565b5f546001600160a01b031633146101255760405163118cdaa760e01b81523360048201526024016101c2565b61020b610312565b5f805460ff60a01b191690557f5db9ee0a495bf2e6ff9c91a7834c1ba4fdd244a5e8aa4e537bd38aeae4b073aa335b6040516001600160a01b03909116815260200160405180910390a1565b5f54600160a01b900460ff16156101255760405163d93c066560e01b815260040160405180910390fd5b5f80546001600160a01b038381166001600160a01b0319831681178455604051919092169283917f8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e09190a35050565b6102d8610257565b5f805460ff60a01b1916600160a01b1790557f62e78cea01bee320cd4e420270b5ea74000d11b0c9f74754ebdbfc544b05a25861023a3390565b5f54600160a01b900460ff1661012557604051638dfc202b60e01b815260040160405180910390fd5b5f6020828403121561034b575f5ffd5b5035919050565b5f60208284031215610362575f5ffd5b81356001600160a01b0381168114610378575f5ffd5b939250505056fea264697066735822122047f4b2b1a3d956220fab3a3465e9e2361e3004ca933ea551c638087e469d7b4364736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/SecureStorage.sol",
+  "buildInfoId": "solc-0_8_28-075b3a59510eaec01a257b93eb3fa80f1d44b7c8"
+}

@@ -8,7 +8,8 @@
     "build": "npx hardhat build",
     "create:node": "npx hardhat node",
     "deploy": "npx hardhat run scripts/deploy.ts --network localhost",
-    "interact": "npx hardhat run scripts/interaction.ts"
+    "interact": "npx hardhat run scripts/interaction.ts",
+    "contract:events": "npx hardhat run scripts/contractEvents.ts"
   },
   "keywords": [],
   "author": "",
